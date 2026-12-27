@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bohui Digital Web CI crée des sites web professionnels, des systèmes de réservation en ligne et des solutions numériques pour les entreprises en Côte d'Ivoire.">
+<title>Bohui Digital Web CI | Le numérique au service de vos ambitions</title>
+<style>
+:root{--navy:#071a33;--navy2:#0d2a4d;--gold:#e8b84b;--cream:#f7f8fb;--ink:#142238;--muted:#64748b;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.6}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{background:rgba(7,26,51,.97);color:white;position:sticky;top:0;z-index:10;border-bottom:1px solid #ffffff20}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:15px 0}.brand{font-weight:800;letter-spacing:.4px;font-size:17px}.brand span{color:var(--gold)}nav{display:flex;gap:22px;align-items:center;font-size:14px}nav a:hover{color:var(--gold)}
+.btn{display:inline-block;background:var(--gold);color:#10213a;padding:12px 19px;border-radius:8px;font-weight:800;border:0;cursor:pointer}.btn:hover{filter:brightness(1.06);transform:translateY(-1px)}.btn-outline{border:1px solid #ffffff80;color:#fff;background:transparent}
+.hero{background:radial-gradient(circle at 85% 25%,#1b4770 0,transparent 34%),linear-gradient(120deg,var(--navy),var(--navy2));color:#fff;padding:92px 0 88px;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:45px;align-items:center}.eyebrow{color:var(--gold);font-weight:800;text-transform:uppercase;letter-spacing:2px;font-size:12px}
+h1{font-size:clamp(36px,5vw,58px);line-height:1.08;margin:15px 0 20px;letter-spacing:-1.5px}.hero p{color:#d7e1ed;max-width:610px;font-size:18px}.hero-actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.visual{background:linear-gradient(145deg,#16395e,#0a1c35);border:1px solid #ffffff25;border-radius:22px;padding:25px;box-shadow:0 25px 65px #0005;transform:rotate(1deg)}
+.visual-top{display:flex;justify-content:space-between;color:#dce8f5;font-size:12px}.visual-card{background:#fff;color:var(--ink);border-radius:14px;padding:20px;margin-top:20px}.visual-card strong{font-size:19px}.visual-line{height:8px;background:#e7edf4;border-radius:9px;margin:13px 0}.visual-line.gold{background:var(--gold);width:70%}.visual-tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:15px}.tag{background:#f0f4f8;border-radius:20px;padding:6px 10px;font-size:11px}
+section{padding:76px 0}.section-head{text-align:center;max-width:700px;margin:0 auto 38px}.section-head h2{font-size:34px;line-height:1.2;color:var(--navy);margin:8px 0 12px}.section-head p{color:var(--muted);margin:0}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.card{border:1px solid #e5eaf0;border-radius:14px;padding:23px;background:#fff;box-shadow:0 8px 25px #0b25400a}.ico{width:46px;height:46px;display:grid;place-items:center;background:#fff5dd;color:#9b6b08;border-radius:12px;font-size:23px}.card h3{color:var(--navy);margin:16px 0 8px;font-size:18px}.card p{color:var(--muted);font-size:14px;margin:0}
+.about{background:var(--cream)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}.about h2{font-size:34px;color:var(--navy);line-height:1.2}.about p{color:var(--muted)}.ticks{padding:0;list-style:none}.ticks li{margin:11px 0}.ticks li:before{content:"✓";color:#b78317;font-weight:900;margin-right:10px}
+.project{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;background:var(--navy);color:white;border-radius:20px;padding:30px}.project-art{background:linear-gradient(145deg,#16466d,#0a1b31);border:1px solid #ffffff25;border-radius:15px;padding:25px;min-height:230px;display:flex;flex-direction:column;justify-content:space-between}.project-art h3{font-size:28px;margin:0}.project-art p{color:#d9e6f3}.project small{color:var(--gold);font-weight:800;letter-spacing:1px}.project p{color:#d2dce8}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{padding:22px;border-radius:14px;background:var(--cream)}.num{color:#a97914;font-size:13px;font-weight:900;letter-spacing:1px}.step h3{color:var(--navy);margin:8px 0}
+.cta{background:linear-gradient(120deg,var(--navy),#12385e);color:#fff;text-align:center}.cta h2{font-size:34px;margin:0 0 10px}.cta p{color:#d3dfeb;margin:0 auto 25px;max-width:650px}
+.contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px}.contact-info{background:var(--navy);color:#fff;padding:28px;border-radius:16px}.contact-info p{color:#d3dfeb}.contact-info a{color:var(--gold);font-weight:700}.form{border:1px solid #e5eaf0;border-radius:16px;padding:25px}.form label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}.form input,.form select,.form textarea{width:100%;padding:12px;border:1px solid #d8e0e9;border-radius:8px;font:inherit;background:#fff}.form textarea{min-height:100px;resize:vertical}.form button{margin-top:16px;width:100%}.hint{font-size:12px;color:var(--muted)}
+footer{background:#041225;color:#c8d4e2;padding:25px 0;font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+@media(max-width:850px){nav{gap:11px;font-size:12px}.cards{grid-template-columns:repeat(2,1fr)}.hero-grid,.about-grid,.project,.contact-grid{grid-template-columns:1fr}.visual{max-width:520px}.steps{grid-template-columns:1fr}}
+@media(max-width:600px){.nav{align-items:flex-start;flex-direction:column}.nav nav{width:100%;overflow-x:auto;padding-bottom:4px}.nav nav a{white-space:nowrap}.nav .btn{display:none}.hero{padding:65px 0}.cards{grid-template-columns:1fr}.section-head h2,.about h2,.cta h2{font-size:29px}section{padding:58px 0}.project{padding:20px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#accueil">BOHUI <span>DIGITAL WEB CI</span></a>
+<nav aria-label="Navigation principale"><a href="#accueil">Accueil</a><a href="#services">Nos services</a><a href="#tarifs">Nos tarifs</a><a href="#realisations">Nos réalisations</a><a href="#apropos">À propos</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="#contact">Demander un devis</a>
+</div></header>
+<main>
+<section class="hero" id="accueil"><div class="wrap hero-grid">
+<div><div class="eyebrow">Votre partenaire numérique en Côte d’Ivoire</div>
+<h1>Faites grandir votre activité grâce au numérique.</h1>
+<p>Nous concevons des sites web professionnels et des solutions simples pour aider les entreprises à mieux présenter leurs services, recevoir des demandes et développer leur activité.</p>
+<div class="hero-actions"><a class="btn" href="#contact">Parler de mon projet</a><a class="btn btn-outline" href="#services">Découvrir nos services</a></div>
+</div>
+<div class="visual"><div class="visual-top"><strong>BOHUI DIGITAL WEB CI</strong><span>Votre présence en ligne</span></div><div class="visual-card"><div class="eyebrow">Une présence qui inspire confiance</div><strong>Votre entreprise, visible en ligne.</strong><div class="visual-line"></div><div class="visual-line gold"></div><div class="visual-tags"><span class="tag">Site vitrine</span><span class="tag">Réservation</span><span class="tag">Contact client</span></div></div></div>
+</div></section>
+<section id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">Ce que nous faisons</div><h2>Des solutions adaptées à votre entreprise</h2><p>Des outils numériques utiles, pensés pour vos clients et faciles à utiliser sur téléphone comme sur ordinateur.</p></div>
+<div class="cards">
+<div class="card"><div class="ico">▣</div><h3>Création de sites web</h3><p>Un site professionnel pour présenter votre entreprise, vos produits et vos services.</p></div>
+<div class="card"><div class="ico">▤</div><h3>Réservation en ligne</h3><p>Des formulaires de réservation pour permettre à vos clients de faire leurs demandes à distance.</p></div>
+<div class="card"><div class="ico">₣</div><h3>Paiement mobile</h3><p>Étude et intégration de solutions de paiement comme Wave et Orange Money selon les accès du commerçant.</p></div>
+<div class="card"><div class="ico">⚙</div><h3>Maintenance web</h3><p>Mises à jour, corrections et accompagnement pour garder votre site clair et fonctionnel.</p></div>
+</div></div></section>
+<section class="about" id="apropos"><div class="wrap about-grid"><div><div class="eyebrow">À propos de nous</div><h2>Le numérique au service de vos ambitions.</h2><p>Bohui Digital Web CI accompagne les entrepreneurs, commerces et entreprises qui souhaitent améliorer leur présence sur Internet.</p><p>Notre priorité : comprendre votre besoin et créer une solution claire, pratique et adaptée à votre activité.</p></div><div><h3 style="color:#071a33">Notre engagement</h3><ul class="ticks"><li>Un échange simple pour comprendre votre projet</li><li>Une présentation adaptée à votre image</li><li>Un site pensé pour les téléphones</li><li>Un accompagnement clair à chaque étape</li></ul><a class="btn" style="margin-top:12px" href="#contact">Discutons de votre projet</a></div></div></section>
+
+<section id="tarifs" class="about"><div class="wrap">
+<div class="section-head"><div class="eyebrow">Tarifs de lancement</div>
+<h2>Des formules accessibles pour démarrer</h2>
+<p>Choisissez une formule de départ. Le prix final est confirmé après discussion de vos besoins.</p></div>
+<div class="cards">
+<div class="card"><div class="ico">▣</div><h3>Site vitrine simple</h3><p>Présentez votre activité, vos services et vos coordonnées.</p><h2 style="color:#071a33">25 000 FCFA</h2><a class="btn" target="_blank" rel="noopener" href="https://wa.me/2250720424151?text=Bonjour%2C%20je%20souhaite%20commander%20un%20site%20vitrine%20simple%20%C3%A0%2025%20000%20FCFA.">Commander sur WhatsApp</a></div>
+<div class="card"><div class="ico">✦</div><h3>Site professionnel</h3><p>Un site complet pour présenter votre entreprise et recevoir des demandes.</p><h2 style="color:#071a33">40 000 FCFA</h2><a class="btn" target="_blank" rel="noopener" href="https://wa.me/2250720424151?text=Bonjour%2C%20je%20souhaite%20commander%20un%20site%20professionnel%20%C3%A0%2040%20000%20FCFA.">Commander sur WhatsApp</a></div>
+<div class="card"><div class="ico">▤</div><h3>Site avec réservation</h3><p>Une interface de demande ou de réservation, selon les fonctionnalités convenues.</p><h2 style="color:#071a33">À partir de 75 000 FCFA</h2><a class="btn" target="_blank" rel="noopener" href="https://wa.me/2250720424151?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20un%20site%20avec%20r%C3%A9servation.">Demander un devis</a></div>
+<div class="card"><div class="ico">⚙</div><h3>Maintenance mensuelle</h3><p>Mises à jour et petites corrections convenues ensemble.</p><h2 style="color:#071a33">10 000 FCFA / mois</h2><a class="btn" target="_blank" rel="noopener" href="https://wa.me/2250720424151?text=Bonjour%2C%20je%20souhaite%20des%20informations%20sur%20la%20maintenance%20mensuelle.">Choisir cette formule</a></div>
+</div>
+<p class="hint" style="text-align:center;margin-top:20px">Tarifs de lancement indicatifs. Le prix final dépend du contenu, du nombre de pages et des fonctionnalités. Hébergement, nom de domaine, services tiers et intégrations de paiement peuvent être facturés séparément après accord. Aucun paiement n'est collecté directement sur ce site.</p>
+</div></section>
+
+<section id="realisations"><div class="wrap"><div class="section-head"><div class="eyebrow">Portfolio</div><h2>Un aperçu de nos réalisations</h2><p>Découvrez un exemple de concept que nous pouvons adapter à votre secteur d'activité.</p></div>
+<div class="project"><div class="project-art"><small>PROJET DÉMONSTRATION</small><h3>IVOIRE<br>EXPRESS</h3><p>Concept de réservation de transport en ligne</p></div><div><div class="eyebrow">Transport & mobilité</div><h2>Une expérience de réservation simplifiée</h2><p>Cette maquette fictive illustre comment une compagnie de transport pourrait présenter ses trajets, recueillir les informations des voyageurs et proposer un parcours de réservation en ligne.</p><p><strong>Important :</strong> Ivoire Express est un projet de démonstration, pas un service de transport réel. Les réservations et paiements de cette maquette ne sont pas actifs.</p><a class="btn" href="#contact">Créer un projet similaire</a></div></div>
+</div></section>
+<section><div class="wrap"><div class="section-head"><div class="eyebrow">Comment ça marche ?</div><h2>Votre projet en trois étapes</h2><p>Un processus simple, de la première discussion à la livraison.</p></div><div class="steps">
+<div class="step"><div class="num">ÉTAPE 01</div><h3>Vous expliquez votre besoin</h3><p>Nous échangeons sur votre activité, vos objectifs et les fonctionnalités souhaitées.</p></div>
+<div class="step"><div class="num">ÉTAPE 02</div><h3>Nous préparons une proposition</h3><p>Vous recevez une proposition adaptée avec les fonctionnalités et le devis.</p></div>
+<div class="step"><div class="num">ÉTAPE 03</div><h3>Nous réalisons votre site</h3><p>Après validation, nous avançons sur la création et vous présentons le résultat.</p></div>
+</div></div></section>
+<section class="cta"><div class="wrap"><h2>Vous avez un projet en tête ?</h2><p>Parlons de votre entreprise et trouvons ensemble la solution numérique qui vous convient.</p><a class="btn" href="#contact">Demander un devis gratuit</a></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Contact</div><h2>Parlons de votre projet</h2><p>Décrivez-nous votre besoin. Nous vous répondrons directement sur WhatsApp.</p></div>
+<div class="contact-grid"><div class="contact-info"><h3>BOHUI DIGITAL WEB CI</h3><p>Le numérique au service de vos ambitions.</p><p><strong>WhatsApp / Téléphone</strong><br><a href="https://wa.me/2250720424151" target="_blank" rel="noopener">+225 07 20 42 41 51</a></p><p><strong>Zone d’activité</strong><br>Côte d’Ivoire</p><p class="hint" style="color:#b9c9d9">Contactez-nous pour discuter de votre site web, de vos réservations en ligne ou de vos besoins numériques.</p></div>
+<form class="form" id="contactForm"><h3 style="margin-top:0;color:#071a33">Demander un devis</h3>
+<label for="nom">Votre nom</label><input id="nom" name="nom" required placeholder="Ex. : Koffi Kouamé">
+<label for="activite">Votre activité</label><input id="activite" name="activite" placeholder="Ex. : transport, commerce, restaurant">
+<label for="service">Service souhaité</label><select id="service" name="service"><option>Création de site web</option><option>Réservation en ligne</option><option>Paiement mobile</option><option>Maintenance de site web</option><option>Autre demande</option></select>
+<label for="details">Décrivez votre projet</label><textarea id="details" name="details" required placeholder="Expliquez-nous ce que vous souhaitez créer..."></textarea>
+<button class="btn" type="submit">Envoyer ma demande sur WhatsApp</button><p class="hint">Le bouton ouvrira WhatsApp avec votre message préparé. Aucun paiement n'est effectué sur cette page.</p>
+</form></div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Bohui Digital Web CI. Tous droits réservés.</span><span>Le numérique au service de vos ambitions.</span></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('contactForm').addEventListener('submit',function(e){
+ e.preventDefault();
+ const nom=document.getElementById('nom').value.trim();
+ const activite=document.getElementById('activite').value.trim();
+ const service=document.getElementById('service').value;
+ const details=document.getElementById('details').value.trim();
+ const message=`Bonjour Bohui Digital Web CI. Je m'appelle ${nom}. Mon activité : ${activite || 'Non précisée'}. Service souhaité : ${service}. Mon projet : ${details}`;
+ window.open('https://wa.me/2250720424151?text='+encodeURIComponent(message),'_blank');
+});
+</script>
+</body></html>
